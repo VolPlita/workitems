@@ -1,0 +1,12 @@
+{
+  "name": "workitems",
+  "private": true,
+  "description": "Personal work-items dashboard",
+  "type": "module",
+  "scripts": {
+    "setup": "npm ci --prefix api && npm ci --prefix web",
+    "test": "npm test --prefix api && npm test --prefix web",
+    "build": "npm run build --prefix web",
+    "dev": "npm run build --prefix web && node scripts/dev-server.mjs"
+  }
+}

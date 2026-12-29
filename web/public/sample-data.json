@@ -1,0 +1,81 @@
+{
+  "_note": "Fictional sample data for demo mode. No real work items.",
+  "items": [
+    {
+      "id": "demo-1",
+      "title": "Speed up widget cache warm-up",
+      "status": "in-progress",
+      "priority": 0,
+      "deadline": "2027-01-15",
+      "estimateHours": 12,
+      "workstream": "Performance",
+      "description": "Fictional example: reduce cold-start time of the widget service by caching parsed templates.",
+      "icon": "feature",
+      "links": [
+        { "url": "https://github.com/contoso-example/widgets/issues/101", "kind": "issue", "label": "contoso-example/widgets#101" },
+        { "url": "https://github.com/contoso-example/widgets/pull/115", "kind": "pull", "label": "contoso-example/widgets#115" }
+      ]
+    },
+    {
+      "id": "demo-2",
+      "title": "Benchmark parser on large inputs",
+      "status": "not-started",
+      "priority": 1,
+      "deadline": "2027-02-01",
+      "estimateHours": 6,
+      "workstream": "Performance",
+      "description": "Fictional example: measure parse time for 10 MB and 100 MB files. No GitHub link yet.",
+      "icon": "benchmark",
+      "links": []
+    },
+    {
+      "id": "demo-3",
+      "title": "Investigate flaky login test",
+      "status": "blocked",
+      "priority": 1,
+      "deadline": "2027-01-08",
+      "estimateHours": 4,
+      "workstream": "Reliability",
+      "description": "Fictional example: the login test fails about once in 50 runs on one build agent.",
+      "icon": "investigation",
+      "links": []
+    },
+    {
+      "id": "demo-4",
+      "title": "Fix crash when config file is empty",
+      "status": "done",
+      "priority": 2,
+      "deadline": "2026-12-20",
+      "estimateHours": 2,
+      "workstream": "Reliability",
+      "description": "Fictional example: show a clear error instead of a crash.",
+      "icon": "bug",
+      "links": [
+        { "url": "https://github.com/contoso-example/tools/pull/42", "kind": "pull", "label": "contoso-example/tools#42" }
+      ]
+    },
+    {
+      "id": "demo-5",
+      "title": "Write setup guide for new contributors",
+      "status": "in-progress",
+      "priority": 3,
+      "deadline": null,
+      "estimateHours": 5,
+      "workstream": "Docs",
+      "description": "Fictional example: one page with the build and test commands.",
+      "icon": "docs",
+      "links": [
+        { "url": "https://github.com/contoso-example/handbook/issues/7", "kind": "issue", "label": "contoso-example/handbook#7" }
+      ]
+    },
+    {
+      "id": "demo-6",
+      "title": "Review retry policy change",
+      "status": "in-progress",
+      "priority": 2,
+      "deadline": "2027-01-10",
+      "workstream": "Reliability",
+      "icon": "review"
+    }
+  ]
+}

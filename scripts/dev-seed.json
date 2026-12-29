@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Fictional private task: refactor job scheduler",
+    "priority": 0,
+    "deadline": "2027-01-12",
+    "estimateHours": 16,
+    "workstream": "Platform",
+    "description": "Fictional private item. Signed-out visitors must not see it.",
+    "notes": "Fictional private notes.",
+    "icon": "feature",
+    "links": ["https://github.com/contoso-example/scheduler/issues/21"]
+  },
+  {
+    "title": "Fictional benchmark: startup time",
+    "status": "in-progress",
+    "priority": 1,
+    "deadline": "2027-01-20",
+    "estimateHours": 6,
+    "workstream": "Performance",
+    "description": "Fictional published item with no GitHub links.",
+    "icon": "benchmark",
+    "visibility": "public",
+    "publishedFields": ["title", "status", "priority", "deadline", "estimateHours", "workstream", "description", "icon"]
+  },
+  {
+    "status": "not-started",
+    "priority": 2,
+    "workstream": "Platform",
+    "icon": "bug",
+    "description": "Fictional item whose title comes from its primary link. The repository is not available, so it stays manual.",
+    "links": ["https://github.com/contoso-example/unavailable-repo/pull/5"]
+  },
+  {
+    "title": "Fictional investigation: memory growth",
+    "status": "blocked",
+    "priority": 1,
+    "workstream": "Performance",
+    "icon": "investigation",
+    "notes": "Fictional private notes."
+  }
+]

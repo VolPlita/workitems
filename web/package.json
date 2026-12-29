@@ -1,0 +1,17 @@
+{
+  "name": "workitems-web",
+  "version": "1.0.0",
+  "description": "Work-items dashboard static site",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^5.32.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "type": "module",
+  "private": true
+}

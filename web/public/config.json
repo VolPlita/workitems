@@ -1,0 +1,5 @@
+{
+  "mode": "demo",
+  "apiBaseUrl": "",
+  "auth": { "type": "none" }
+}

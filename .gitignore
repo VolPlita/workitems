@@ -3,3 +3,5 @@ dist/
 .local*
 .env*
 local.settings.json
+.azure/
+*.pem
